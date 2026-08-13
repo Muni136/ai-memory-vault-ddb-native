@@ -1,0 +1,15 @@
+# Never commit these
+global_brain.db
+session.log
+chroma/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+mcp.json
+*.bak
+*.log
+.DS_Store
+.Rapp.history
+node_modules/
